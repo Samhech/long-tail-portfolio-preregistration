@@ -67,7 +67,8 @@ Private repository snapshot: commit `fa42baa550ee5e69fae624fa2ae14cbdee2051d9` (
   SHA-256: `55f5049d925e3a049f7b9145f238c7b2ba1e1d1e017d9408bd752eb413986c69`
 - H21-2026: flows into the niche ETFs of cohort E2 (3 niche ETFs; the cohort and its event date are set by the Fidelity list fingerprinted below), against 231 control niches (`resultats/h1921_h21_2026_prediction.csv`), frozen by the single launch of 18 October 2026 before any month of its window was read. Expected power is 0.016 (far below 0.80), so it is published as a reading, not a counted test.  
   SHA-256: `3a46a8d54eb71b78a289d6d345c5511dbd7a69f9c7bfe69d4b0c692bd96ae03f`
-- Step 16: Q4 2026 redemption requests of 7 funds (`resultats/etape16_previsions_4T2026.csv`), not yet computed. The file will be frozen, and its fingerprint pushed here the same day, by 15 November 2026 at the latest and, for each fund, before that fund files the final amendment (SC TO-I/A) or 8-K letter of its Q4 2026 tender, whichever comes first.
+- Step 16: Q4 2026 redemption requests of 7 funds (`resultats/etape16_previsions_4T2026.csv`), frozen by its single run on 10 November 2026 at 15:03 (Paris time), before any of the 7 funds filed the final results of its Q4 2026 tender. Inputs: frozen panel (fingerprint above) and the Q3 2026 inputs file (`data/etape16_entrees_previsions.csv`, SHA-256 `844a7dd464018652497f6dda6b0aeb1ac74e12def1091edd0af18faedc60b4e2`).  
+  SHA-256: `a5e86d1bc478f7eaba9301ba23de807a0d436fb7ad7f3b2b59cbd8691bf3057d`
 - The forecasts are scored in 2027, once the Q4 2026 filings are public; the files are published with the score.
 
 ## H19-H21 (long tail of US ETFs, pre-registered 16 October 2026)
@@ -160,13 +161,13 @@ A separate reading, computed by its own script after the H22 result line, withou
 
 ### H22 launch stopped by a code defect, and its single corrected relaunch (23 October 2026)
 
-The single launch wrote its launch line, then stopped while reading the Bloomberg workbooks: a block number read back as text made the workbook path empty. It wrote no result and no output, and displayed nothing but the error message; it is not counted as a trial. As the text allows (section 10, step 7), the protocol now has a section ¬´ Correction apr√®s le lancement de H22 ¬ª, and one relaunch with outputs suffixed `_corrige` carries H22's single trial. The fix is one line (block and rank read as integers); no rule, threshold, seed, sample, model or frozen file changes. Before the relaunch, the whole launch path and the conditional reading were rehearsed end to end on a copy of the project in which every outcome file had been replaced by invented data.
+The single launch wrote its launch line, then stopped while reading the Bloomberg workbooks: a block number read back as text made the workbook path empty. It wrote no result and no output, and displayed nothing but the error message; it is not counted as a trial. As the text allows (section 10, step 7), the protocol now has a section « Correction après le lancement de H22 », and one relaunch with outputs suffixed `_corrige` carries H22's single trial. The fix is one line (block and rank read as integers); no rule, threshold, seed, sample, model or frozen file changes. Before the relaunch, the whole launch path and the conditional reading were rehearsed end to end on a copy of the project in which every outcome file had been replaced by invented data.
 
 | File | Content | SHA-256 |
 |---|---|---|
-| `R/longue_traine_h22.R` | H22 test, corrected (was `05c522ec‚Ä¶` above) | `69e965aaff38fbc1851d8a20009f8d91ddadbbb560600d6132465c0580981635` |
+| `R/longue_traine_h22.R` | H22 test, corrected (was `05c522ec…` above) | `69e965aaff38fbc1851d8a20009f8d91ddadbbb560600d6132465c0580981635` |
 | `tests/test_h22.R` | Unit tests, with test 45 for the defect (45 blocks) | `afd68e9daac68a2828db2dd1e738d1f3af6d2b2290b69e545cd7aea07923c715` |
-| `rapport/protocole_validation.md` | Full protocol, with the correction section appended (its first 842,034 bytes are the file fingerprinted above as `a7fe81a7‚Ä¶`) | `aa23856ad84a3459cc3b2ebe38628813764235f15088ee583e105ce4e574022f` |
+| `rapport/protocole_validation.md` | Full protocol, with the correction section appended (its first 842,034 bytes are the file fingerprinted above as `a7fe81a7…`) | `aa23856ad84a3459cc3b2ebe38628813764235f15088ee583e105ce4e574022f` |
 
 ## Official results (as of 23 October 2026)
 
