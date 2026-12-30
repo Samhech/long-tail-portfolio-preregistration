@@ -169,6 +169,20 @@ The single launch wrote its launch line, then stopped while reading the Bloomber
 | `tests/test_h22.R` | Unit tests, with test 45 for the defect (45 blocks) | `afd68e9daac68a2828db2dd1e738d1f3af6d2b2290b69e545cd7aea07923c715` |
 | `rapport/protocole_validation.md` | Full protocol, with the correction section appended (its first 842,034 bytes are the file fingerprinted above as `a7fe81a7…`) | `aa23856ad84a3459cc3b2ebe38628813764235f15088ee583e105ce4e574022f` |
 
+## Private-credit withdrawals and loan limits: one forecast and two sets of rules (published here on 30 December 2026)
+
+A separate line of work from the tests above.
+
+| What | Fixed on | File | SHA-256 |
+|---|---|---|---|
+| Forecast of withdrawal requests in the fourth quarter of 2026, 38 private-credit funds | 21 Dec 2026 | `forecast_2026T4_B0_frozen.csv` | `d8e3b36422798dc5900ddf7c60f0b82f416e2405eaee4aec21c8f27ac34634a4` |
+| Rule for scoring that forecast (version 2), with its program and its list of 30 funds | 30 Dec 2026 | `HASHES.txt` | `7f28bce00cb075d15a036a860e8e2e670126009f01a921a98bde4bcb5eb872d7` |
+| Rules of a forward test: do funds close to their loan limits lose more in the first half of 2027? | 29 Dec 2026 | `HASHES.txt` | `d5c75a98126c67ff8d102336ee437dbeef80b1702a7400e1c0403096de84fa4e` |
+
+- Each `HASHES.txt` lists the fingerprints of every file of its locked folder, so one code covers the whole folder.
+- GitHub's date proves only that these files existed on 30 December 2026. The earlier dates come from the project's own record.
+- On 21 December, 8 of the 38 funds had already reported. They are left out of the score, which is why the rule covers 30 funds. Others may have reported before 30 December without being noticed; the rule says how those are handled.
+
 ## Official results (as of 23 October 2026)
 
 Each official verdict is the one written in the trial journal by the single launch. Verdicts retained after a launch are shown apart, with their date; they never replace the official verdict.
