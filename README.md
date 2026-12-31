@@ -183,6 +183,18 @@ A separate line of work from the tests above.
 - GitHub's date proves only that these files existed on 30 December 2026. The earlier dates come from the project's own record.
 - On 21 December, 8 of the 38 funds had already reported. They are left out of the score, which is why the rule covers 30 funds. Others may have reported before 30 December without being noticed; the rule says how those are handled.
 
+## Loans and shares of the same listed company: rules of one test (published here on 31 December 2026)
+
+A separate line of work from the tests above.
+
+| What | Fixed on | File | SHA-256 |
+|---|---|---|---|
+| Rules, programs and loan-price tables of one test with two questions: does a public change in a company's loan price come before its share price, or does the share move first and private credit funds follow? | 31 Dec 2026 | `HASHES.txt` | `d35b2b412700c536bcddb0802dfb3c77c9eb2e1b0508103bbfb1af6a457f8928` |
+
+- `HASHES.txt` lists the fingerprints of every file of the locked folder, so one code covers the whole folder.
+- The loan prices had been seen when the rules were written. No share return had been joined to them. The test will be run once, not before 11 January 2027.
+- GitHub's date proves only that these files existed on 31 December 2026.
+
 ## Official results (as of 23 October 2026)
 
 Each official verdict is the one written in the trial journal by the single launch. Verdicts retained after a launch are shown apart, with their date; they never replace the official verdict.
